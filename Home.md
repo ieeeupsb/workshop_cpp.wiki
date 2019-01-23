@@ -4,12 +4,10 @@ Welcome to our C++, we've worked hard to create what we hope you'll find informa
 
 ## Workshop Plan
 
-1. [Why Learn C++](WhyLearnCpp.md)
-2. [Programming In C++]()
-    * [Stages Of Development]()
-    * [Setup]()
-3. [Hello World](HelloWorld.md)
-    * #include
-    * Commments
-    * namespace
-    * main()
+1. [Why Learn C++](WhyLearnCpp)
+2. [Programming In C++](ProgrammingInCpp)
+    * [Stages Of Development](ProgrammingInCpp#Typical C++ Develop Environment)
+    * [Setup](ProgrammingInCpp#Typical C++ Develop Environment)
+3. [Hello World](HelloWorld)
+4. [Variables and Operators]
+    * [Exercises]
