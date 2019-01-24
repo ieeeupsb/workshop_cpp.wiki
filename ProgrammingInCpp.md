@@ -1,6 +1,6 @@
 # Stages of C++ Program Development
 
-## Typical C++ Develop Environment
+## Typical C++ Development Environment
 
 In order to develop a program in C++, we have 6 steps:
 
@@ -29,7 +29,7 @@ For simple C++ programs and for begginers, this is probably the fastest and easi
 
 ### IDEs (Recommended for the Workshop)
 
-An IDE (Integrated Development Environment) is software that helps you write code, offering code completion, code suggestions, and other neat stuff (note that some code editors, with additional extensions/plugins, also offer those neat perks). It usually has a built-in compiler, so running or debugging your program requires one click. An IDE might be useful when developing large projects. It's also worth mentioning that you can use the first approach and still access tools for debugging, however that is typically done in a terminal which is not very user friendly at first (`gdb` and `valgrind` are examples to extremely useful and powerful tools for C developers).
+An IDE (Integrated Development Environment) is software that helps you write code, offering code completion, code suggestions, and other neat stuff (note that some code editors, with additional extensions/plugins, also offer those neat perks). It usually has a built-in compiler, so running or debugging your program requires one click. An IDE might be useful when developing large projects. It's also worth mentioning that you can use the first approach and still access tools for debugging, however that is typically done in a terminal which is not very user friendly at first.
 
 - CodeBlocks (Lightweight)
 - Visual Studio (User friendly but very heavy)
