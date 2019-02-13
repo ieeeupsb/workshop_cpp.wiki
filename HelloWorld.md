@@ -102,7 +102,7 @@ Output:
 ## Brackets
 
 ```C++
-} // begins body of function
+{ // begins body of function
     ...
 } // ends body of function
 ```
