@@ -163,4 +163,36 @@ no whitespace characters are necessary between `fruit` and `=`, or between `=` a
 
 ## Namespaces
 
-WRITE STUFF HERE :)
+In C++, sometimes we want to create two functions or objects with the same name (we will talk about this later). For example, if we want to show information about a school or a person we may want to create two methods named show() that prints in the screen some information that characterizes a person or a school. Namespaces is one of the ways to do that. 
+In the Hello World example you saw the using of namespaces:
+```C++
+std::cout << "Hello World!" << std::endl; // display message
+```
+In this example we use two objects of a standard namespace called std. This means that you can create a cout object with other meaning in other namespace.
+
+To create a namespace you have to use the following syntax:
+```C++
+namespace namespace_name {
+  //Code
+}
+```
+
+Now you can acess your namespace by just doing what we have done in the previous code:
+```C++
+namespace_name::func();
+```
+
+To decrease the code you have to write, C++ also includes a keyword *using* that makes the code inside the namespace you specify available. In the Hello World program we could just do:
+```C++
+using namespace std;
+cout << "Hello World!" << endl;
+```
+You can also make only a function available - 
+```C++
+using namespace std::cout;
+cout << "Hello World!" << std::endl;
+```
+\- but this is not the best way to use this syntax.
+
+Be aware that you can have conflicts when you use the keyword *using* if you have two elements with the same name in two different namespaces and you reference both in code. 
+
