@@ -32,14 +32,55 @@ An **int** is a type of variable that stores, guess what, an integer. That means
 There are many ways to store a integer, depending on the range you want to use. In the following table you can see the most common type of integer variables, the range you can represent and the memory you use to represents it.
 
 
-| Variable Type | Value Range | Storage Syze |
-|---------------|-------------|--------------|
-| int           |             |              |
-| unsigned int  |             |              |
-| short         |             |              |
-| unsigned short|             |              |
-| long          |             |              |
-| unsigned long |             |              |
-
+| Variable Type |           Value Range          | Storage Syze |
+|---------------|--------------------------------|--------------|
+| int           | -2147483648 to 2147483647      |   4 bytes    |
+| unsigned int  | 0 to 4294967295                |   4 bytes    |
+| short         | -32768 to 32767                |   2 bytes    |
+| unsigned short| 0 to 65,535                    |   2 bytes    |
 
 ### Floats and Doubles
+
+We saw previous how do we represent an integer number. But why do we represent real numbers?
+
+We use the IEEE 754 floating point representation (you can visit [this](https://steve.hollasch.net/cgindex/coding/ieeefloat.html) website to learn more about this representation). And how do we do this?
+
+If we want to use simple precision we use the float type of variable, but if we want to use double precision we use, like the name says, the double type of variable. You can do just this:
+```C++
+float simp_prec_num = 3.5;
+double doub_prec_num = 3.5;
+```
+
+You may wonder what's the different between the two types of variables because we have assign 3.5 to both variables.
+
+If you read all the documentation we mention above, you realize that the simple precision uses 32 bits (4 bytes) and double precision uses 64 bits (8 bytes). Due to this representation you may experience some errors in your programs. But this is not in the scope of this workshop.
+
+The only thing you have to know is that you have two different ways to represent decimal numbers.
+
+## Characters
+
+A *char* variable stores a character. In C++ and almost every language a character is represented between two \'. If you try to assign to a char a character between two \", the compiler will throw an error.
+```C++
+char a = 'a';
+char b = "b"; //error: invalid conversion from 'const char*' to 'char'
+```
+
+## Booleans
+
+Named after George Boole, a boolean can be either true or false. This type of variable is very useful to use in loops and decision structures like we will 
+see later. Here is an example of its use:
+```C++
+bool im_tired = false;
+if(im_tired)
+ sleep();
+else
+ learn_cpp();
+```
+
+## Arrays
+
+NOT COMPLETED
+
+## Strings
+
+NOT COMPLETED
