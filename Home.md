@@ -10,5 +10,5 @@ Welcome to our C++, we've worked hard to create what we hope you'll find informa
     * [Setup](ProgrammingInCpp#what-do-you-need-to-develop-a-program-in-c)
 3. [Hello World](HelloWorld)
     * [C++ - Basic Syntax](HelloWorld#c---basic-syntax)
-4. [Variables and Operators]
+4. [Variables and Operators](VariablesAndOperator)
     * [Exercises]
