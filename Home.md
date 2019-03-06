@@ -4,11 +4,11 @@ Welcome to our C++, we've worked hard to create what we hope you'll find informa
 
 ## Workshop Plan
 
-1. [Why Learn C++](WhyLearnCpp)
-2. [Programming In C++](ProgrammingInCpp)
-    * [Stages Of Development](ProgrammingInCpp#typical-c-develop-environment)
-    * [Setup](ProgrammingInCpp#what-do-you-need-to-develop-a-program-in-c)
-3. [Hello World](HelloWorld)
-    * [C++ - Basic Syntax](HelloWorld#c---basic-syntax)
-4. [Variables and Operators](VariablesAndOperators)
-    * [Exercises]
+1. [Why Learn C++](section01_why_learn_cpp)
+2. [Programming In C++](section02_programming_in_cpp)
+    * [Stages Of Development](section02_programming_in_cpp#typical-c-develop-environment)
+    * [Setup](section02_programming_in_cpp#what-do-you-need-to-develop-a-program-in-c)
+3. [Hello World](section03_hello_world)
+    * [C++ - Basic Syntax](section03_hello_world#c---basic-syntax)
+4. [Variables and Operators](section04_introduction)
+    * [Exercises](section04_exercises)
