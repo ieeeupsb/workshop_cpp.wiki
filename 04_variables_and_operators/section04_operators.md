@@ -24,11 +24,14 @@ Once we reach `c` there are no further operators or expressions to be evaluated,
 Remember that the assignment operator, `=`, well.. it's an operator. So, is the expression `sum = a+b+c` evaluated to some value? YES! It's evaluated to the same value you assign to the variable `sum`. So, you are allowed to do stuff like this:
 
 ```C++
+using namespace std;
+
 int main()
 {
     int a = 1, b = 4, c = 0, sum1, sum2;
     sum2 = (sum1 = a+b+c); // sum2 is initialized to the same value as sum1
-    printf("Sum 2 = %d\nSum 1 = %d", sum2, sum1);
+    cout << "Sum 2 = " << sum2 << endl;
+    cout << "Sum 1 = " << sum1 << endl;
 }
 ```
 

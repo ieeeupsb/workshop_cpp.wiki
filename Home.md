@@ -12,3 +12,4 @@ Welcome to our C++, we've worked hard to create what we hope you'll find informa
     * [C++ - Basic Syntax](section03_hello_world#c---basic-syntax)
 4. [Variables and Operators](section04_introduction)
     * [Exercises](section04_exercises)
+5. [Control Flow](section05_introduction)
