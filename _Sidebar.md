@@ -1,17 +1,18 @@
 # Intro
- * [Home]()
- * [Repository]()
+ * [Home](https://github.com/ieeeupsb/workshop_cpp/wiki)
+ * [Repository](https://github.com/ieeeupsb/workshop_cpp)
  * [Presentation]()
 
 # Topics
- 1.
- 2.
- 3.
+1. [Why Learn C++](section01_why_learn_cpp)
+2. [Programming In C++](section02_programming_in_cpp)
+3. [Hello World](section03_hello_world)
+4. [Variables and Operators](section04_introduction)
 
 # Exercises
- 1.
- 2.
- 3.
+1. [Variables and Operators](section04_exercises)
+2.
+3.
 
 # Brought to you by:
 <p align="center">
@@ -31,6 +32,12 @@
   <img src="https://avatars2.githubusercontent.com/u/36743339?s=400&v=4" width="70" align="center">
   <br><br>
    :octocat:<a href="https://github.com/pemesteves" align="right">Pedro Esteves</a><br />
+</p>
+<p align="center">
+  <br>
+  <img src="https://avatars0.githubusercontent.com/u/5472505?s=400&v=4" width="70" align="center">
+  <br><br>
+   :octocat:<a href="https://github.com/fabiodrg666" align="right">Fábio Gaspar</a><br />
 </p>
 
 ---
