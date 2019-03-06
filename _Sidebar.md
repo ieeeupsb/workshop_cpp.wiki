@@ -8,10 +8,11 @@
 2. [Programming In C++](section02_programming_in_cpp)
 3. [Hello World](section03_hello_world)
 4. [Variables and Operators](section04_introduction)
+5. [Control Flow](section05_introduction)
 
 # Exercises
 1. [Variables and Operators](section04_exercises)
-2.
+2. [Control Flow](section05_exercises)
 3.
 
 # Brought to you by:
