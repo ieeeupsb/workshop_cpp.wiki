@@ -8,8 +8,12 @@ Radius? 2
 Area = ...
 Perimeter = ...
 ```
-
-Tip: For PI constant value, you can declare a variable and assign `3.1415926` (the result doesn't need to be very precise, so this is good enough). 
+<details> 
+  <summary>Tip </summary> 
+  <p>For PI constant value, you can declare a variable and assign `3.1415926` (the result doesn't need to be very precise, so this is good enough). </p>
+  <p>If you want a more precise result, you can assign to this variable the value of 4*atan(1) (Don't forget to include math.h). </p>
+</details>
+<br/>
 
 2. Write a program that converts a temperature in Celsius to Fahrenheit. `1F = 1C × 1.8 + 32`
 
