@@ -9,11 +9,12 @@
 3. [Hello World](section03_hello_world)
 4. [Variables and Operators](section04_introduction)
 5. [Control Flow](section05_introduction)
+6. [Data Structures](section06_introduction)
 
 # Exercises
 1. [Variables and Operators](section04_exercises)
 2. [Control Flow](section05_exercises)
-3.
+3. [Data Structures](section06_exercises)
 
 # Brought to you by:
 <p align="center">
