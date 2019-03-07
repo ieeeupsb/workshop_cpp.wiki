@@ -68,15 +68,11 @@ Sum of digits = 15
 
 <details>
  <summary> Tip 1 </summary>
- <p> &emsp; Use the % (remainder) operator to access rightmost digits </p>
+ <p> &emsp; Use the % (remainder) operator to access rightmost digits. Also, don't forget the / (division) operator to get the left part of the number </p>
 
  <details>
   <summary> Tip 2 </summary>
-  <p> &emsp; Also, don't forget the / (division) operator to get the left part of the number </p>
-  <details>
-   <summary> Tip 3 </summary>
-   <p> &emsp; 123 % 10 = 3 and (int)floor(129/10) = 12 </p>
-  </details>
+  <p> &emsp; 123 % 10 = 3 and (int)floor(129/10) = 12 </p>
  </details>
 </details>
 
@@ -90,17 +86,8 @@ Factors : 2 3 3 5 7 41
 ```
 
 <details>
- <summary> Tip 1 </summary>
- <p> &emsp; Use the % (remainder) operator to access rightmost digits </p>
-
- <details>
-  <summary> Tip 2 </summary>
-  <p> &emsp; Also, don't forget the / (division) operator to get the left part of the number </p>
-  <details>
-   <summary> Tip 3 </summary>
-   <p> &emsp; 123 % 10 = 3 and (int)floor(129/10) = 12 </p>
-  </details>
- </details>
+ <summary> Tip </summary>
+ <p> &emsp; Use the % (remainder) operator </p>
 </details>
 
 <br>
@@ -118,15 +105,6 @@ Average grade is 10.800000
 ```
 
 <details>
- <summary> Tip 1 </summary>
- <p> &emsp; Use the % (remainder) operator to access rightmost digits </p>
-
- <details>
-  <summary> Tip 2 </summary>
-  <p> &emsp; Also, don't forget the / (division) operator to get the left part of the number </p>
-  <details>
-   <summary> Tip 3 </summary>
-   <p> &emsp; 123 % 10 = 3 and (int)floor(129/10) = 12 </p>
-  </details>
- </details>
+ <summary> Tip </summary>
+ <p> &emsp; Keep track of sum and number of inputs </p>
 </details>
