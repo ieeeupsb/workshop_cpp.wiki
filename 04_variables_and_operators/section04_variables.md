@@ -77,22 +77,6 @@ else
  learn_cpp();
 ```
 
-## Arrays
-
-Arrays are a fundamental concept to programming. Imagine you want to represent the temperatures of each month of a year. Instead of creating 12 variables you can create only one array to store all the temperatures, because **an array can store multiple values of the same type**. You can create an array with every type we talk before.
-
-To create an array that represents the temperatures example you have two ways:
-```C++
-int array[12]; //You declared an array that can store 12 int variables
-int array2[] = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11}; //You declared and initialize an array with 12 int variables
-```
-
-After you have declared the array you can access all positions
-```C++
-array[1] = 5;
-std::cout << array[2] << std::endl;
-```
-
 ## Strings
 
 C++ provides the **two** following types of string representation:

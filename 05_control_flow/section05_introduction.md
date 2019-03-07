@@ -2,7 +2,7 @@
 
 So far we have written instructions that are run sequentially. In many programming scenarios we need to perform some tasks only when specific conditions are true.
 
-In this section the mechanisms in C that allow control flow are covered.
+In this section the mechanisms in C++ that allow control flow are covered.
 
 1. [The `if..else if...else` statement](section05_if_statement)
 2. [The `switch` statement](section05_switch)
