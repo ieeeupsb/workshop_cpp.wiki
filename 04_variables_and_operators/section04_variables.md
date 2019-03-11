@@ -1,6 +1,6 @@
 # Introduction
 
-We live in the data age. Data makes the world go 'round and the same can be said in relation to programs. There are different kind of data, so we have different kinds of **variables**. Variables are a portion of memory that can store a value. In the end, it's all represented as *bits*, but is useful to store and manipulate a string as a **String** and an integer as an **int**.
+We live in the data age. Data makes the world go 'round and the same can be said in relation to programs. There are different kinds of data, so we have different kinds of **variables**. Variables are a portion of memory that can store a value. In the end, it's all represented as *bits* but is useful to store and manipulate a string as a **String** and an integer as an **int**.
 
 To declare and initialize a variable in C++, we use and following syntax:
 ```C++
@@ -29,10 +29,10 @@ We know different types of numbers: integer, rational, real... And depending on 
 
 An **int** is a type of variable that stores, guess what, an integer. That means if you try to do an assignment like `int i=3.14;` and then do `cout << i;`, the number that is going to be printed is just **3** because C++ converts the number you assign to the int variable to the integer below.
 
-There are many ways to store a integer, depending on the range you want to use. In the following table you can see the most common type of integer variables, the range you can represent and the memory you use to represents it.
+There are many ways to store an integer, depending on the range you want to use. In the following table, you can see the most common type of integer variables, the range you can represent and the memory you use to represent it.
 
 
-| Variable Type |           Value Range          | Storage Syze |
+| Variable Type |           Value Range          | Storage Size |
 |---------------|--------------------------------|--------------|
 | int           | -2147483648 to 2147483647      |   4 bytes    |
 | unsigned int  | 0 to 4294967295                |   4 bytes    |
@@ -45,21 +45,21 @@ We saw previous how do we represent an integer number. But why do we represent r
 
 We use the IEEE 754 floating point representation (you can visit [this](https://steve.hollasch.net/cgindex/coding/ieeefloat.html) website to learn more about this representation). And how do we do this?
 
-If we want to use simple precision we use the float type of variable, but if we want to use double precision we use, like the name says, the double type of variable. You can do just this:
+If we want to use simple precision we use the float type of variable, but if we want to use double precision we use like the name says, the double type of variable. You can do just this:
 ```C++
 float simp_prec_num = 3.5;
 double doub_prec_num = 3.5;
 ```
 
-You may wonder what's the different between the two types of variables because we have assign 3.5 to both variables.
+You may wonder what's the difference between the two types of variables because we have assign 3.5 to both variables.
 
-If you read all the documentation we mention above, you realize that the simple precision uses 32 bits (4 bytes) and double precision uses 64 bits (8 bytes). Due to this representation you may experience some errors in your programs. But this is not in the scope of this workshop.
+If you read all the documentation we mention above, you realize that the simple precision uses 32 bits (4 bytes) and double precision uses 64 bits (8 bytes). Due to this representation, you may experience some errors in your programs. But this is not in the scope of this workshop.
 
 The only thing you have to know is that you have two different ways to represent decimal numbers.
 
 ## Characters
 
-A *char* variable stores a character. In C++ and almost every language a character is represented between two \'. If you try to assign to a char a character between two \", the compiler will throw an error.
+A *char* variable stores a character. In C++ and almost every language, a character is represented between two \'. If you try to assign to a char a character between two \", the compiler will throw an error.
 ```C++
 char a = 'a';
 char b = "b"; //error: invalid conversion from 'const char*' to 'char'
@@ -67,7 +67,7 @@ char b = "b"; //error: invalid conversion from 'const char*' to 'char'
 
 ## Booleans
 
-Named after George Boole, a boolean can be either `true` or `false`. This type of variable is very useful to use in loops and decision structures like we will see later. Here is an example of its use:
+Named after George Boole, a boolean can be either `true` or `false`. This type of variable is very useful to use in loops and decision structures as we will see later. Here is an example of its use:
 
 ```C++
 bool im_tired = false;
@@ -78,10 +78,10 @@ else
    learn_cpp();
 ```
 
-We can also make a condition the oposite boolean value of what it is supposed to be using the `!` operator as we will see. But it looks something like this:
+We can also make a condition the opposite boolean value of what it is supposed to be using the `!` operator as we will see. But it looks something like this:
 
 ```C++
-bool notTue = false;
+bool notTrue = false;
 
 if(!notTrue)
    cout << "Not not true is true!" << endl;
@@ -131,7 +131,7 @@ When the above code is compiled and executed, it produces the following result:
 Greeting message: Hello
 ```
 
-C++, like C, supports a wide range of functions that manipulate null-termined string:
+C++, like C, supports a wide range of functions that manipulate null-terminated string:
 
 | Function         | Purpose                                          |
 |------------------|--------------------------------------------------|
@@ -190,4 +190,16 @@ Another primitive data type is void. This means nothing or can be used as a gene
 void foo() {
     
 }
+```
+
+## The *const* keyword
+
+In C++ and almost every programming language, we have the concept of constant - a "variable" that cannot be modified.
+
+If you are starting programming this can seem useless, but in fact, is a useful resource of programming languages.
+
+Imagine you want to store the value of PI... You know that this value won't change while your program runs. So you can declare this value as a constant and prevent you from changing its value. 
+
+```C++
+const PI = 4*atan(1);
 ```
