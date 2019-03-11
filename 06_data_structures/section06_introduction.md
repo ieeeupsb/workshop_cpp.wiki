@@ -12,4 +12,4 @@ That's where **data structures** come in, and in this section we'll learn more a
 6. [Stack](section06_data_structures#Stack)
 7. [Pair](section06_data_structures#Pair)
 8. [Heap](section06_data_structures#Heap)
-9. [Exersices](section06_exercises)
+9. [Exercises](section06_exercises)

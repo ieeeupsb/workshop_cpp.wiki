@@ -4,7 +4,7 @@ Now that you know what a variable is and how to assign values, let's talk about 
 
 An operator is just a symbol that operates on constant values and/or variables. Those operations can be arithmetic, logical, assignment (assign a value to some variable), etc.
 
-```C
+```C++
 int a = 1, b = 4, c = 0;
 int sum = a + b + c;
 ```

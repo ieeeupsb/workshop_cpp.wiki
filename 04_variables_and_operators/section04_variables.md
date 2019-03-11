@@ -67,14 +67,24 @@ char b = "b"; //error: invalid conversion from 'const char*' to 'char'
 
 ## Booleans
 
-Named after George Boole, a boolean can be either `true` or `false`. This type of variable is very useful to use in loops and decision structures like we will 
-see later. Here is an example of its use:
+Named after George Boole, a boolean can be either `true` or `false`. This type of variable is very useful to use in loops and decision structures like we will see later. Here is an example of its use:
+
 ```C++
 bool im_tired = false;
+
 if(im_tired)
- sleep();
+   sleep();
 else
- learn_cpp();
+   learn_cpp();
+```
+
+We can also make a condition the oposite boolean value of what it is supposed to be using the `!` operator as we will see. But it looks something like this:
+
+```C++
+bool notTue = false;
+
+if(!notTrue)
+   cout << "Not not true is true!" << endl;
 ```
 
 ## Strings
