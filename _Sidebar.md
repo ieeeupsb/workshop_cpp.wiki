@@ -15,7 +15,7 @@
 # Exercises
 1. [Variables and Operators](section04_exercises)
 2. [Control Flow](section05_exercises)
-3. [Data Structures](section06_exercises)
+3. [Data Structures](section07_exercises)
 
 # Brought to you by:
 <p align="center">
