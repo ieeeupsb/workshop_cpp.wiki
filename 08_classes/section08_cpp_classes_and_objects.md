@@ -36,7 +36,7 @@ using namespace std;
 class Box {
    public:
       double length;   // Length of a box
-      double breadth;  // Breadth of a box
+      double width;    // Width of a box
       double height;   // Height of a box
 };
 
@@ -48,19 +48,19 @@ int main() {
    // box 1 specification
    Box1.height = 5.0; 
    Box1.length = 6.0; 
-   Box1.breadth = 7.0;
+   Box1.width = 7.0;
 
    // box 2 specification
    Box2.height = 10.0;
    Box2.length = 12.0;
-   Box2.breadth = 13.0;
+   Box2.width = 13.0;
    
    // volume of box 1
-   volume = Box1.height * Box1.length * Box1.breadth;
+   volume = Box1.height * Box1.length * Box1.width;
    cout << "Volume of Box1: " << volume << endl;
 
    // volume of box 2
-   volume = Box2.height * Box2.length * Box2.breadth;
+   volume = Box2.height * Box2.length * Box2.width;
    cout << "Volume of Box2: " << volume << endl;
    return 0;
 }
@@ -83,7 +83,7 @@ Let us take previously defined class to access the members of the class using a 
 class Box {
    public:
       double length;            // Length of a box
-      double breadth;           // Breadth of a box
+      double width;             // Width of a box
       double height;            // Height of a box
       double getVolume(void);   // Returns box volume
 };
@@ -91,6 +91,7 @@ class Box {
 
 Member functions can be defined **within the class definition** or **separately using scope resolution operator '::'**, like so:
 
+### box.h
 ```C++
 /* In box.h header file */
 class Box {
@@ -99,24 +100,25 @@ class Box {
         double getVolume(void);   // Returns box volume
 };
 ```
-
+### box.cpp
 ```C++
 /* In box.cpp source file */
 #include "box.h"
 
 double Box::getVolume() {
-    return length * breadth * height;
+    return length * width * height;
 }
 ```
 
-**OR**
+### **OR**
+We can declare everything on a file (though this might get confusing).
 
 ```C++
 class Box {
    public:
         /* ... */
         double getVolume(void) {    // Returns box volume
-            return length * breadth * height;
+            return length * width * height;
         }
 };
 ```
@@ -142,6 +144,20 @@ class Object {
 
  * A `protected` member variable or function is very similar to a private member but it provided one additional benefit that they **can be accessed in child classes which are called derived classes**.
 
+## `this` keyword
+
+We should use the `this` keyword when we want to specify that we are trying to access the **object's data members** inside the **same object's functions**. We don't have to use `this` all the time, but it can make the code more legible.
+
+```C++
+Box::Box(double length, double width, double height) {
+   this.length = length;
+   this.width = width;
+   this.height = height;
+}
+```
+
+In this example we can see that Box constructor's paramaters are `length`, `width` and `height`, which have the same name as Box's data members, so we **must use `this`**.
+
 ## Complete Class Example
 
 To better illustrate what we have learnt so far, please go through the box example 
@@ -149,16 +165,25 @@ To better illustrate what we have learnt so far, please go through the box examp
 ### box.h
 ```C++
 class Box {
+   private:
+      double length;       // Length of a box
+      double width;        // Width of a box
+      double height;       // Height of a box
    public:
-      double length;         // Length of a box
-      double breadth;        // Breadth of a box
-      double height;         // Height of a box
-
-      // Member functions declaration
+      // Constructors
+      Box(); // Default Constructor
+      Box(double length, double width, double height);
+      /* --- Member function declaration --- */
+      // getters
+      double getLenght();
+      double getWidth();
+      double getHeight();
+      // setters
+      void setLenght(double length);
+      void setWidth(double width);
+      void setHeight(double heigth);
+      // Other useful functions
       double getVolume(void);
-      void setLength( double len );
-      void setBreadth( double bre );
-      void setHeight( double hei );
 };
 ```
 
@@ -166,45 +191,70 @@ class Box {
 ```C++
 #include "box.h"
 
-// Member functions definitions
-double Box::getVolume(void) {
-   return length * breadth * height;
+Box::Box() {
+   length = 0;
+   width = 0;
+   height = 0;
+}
+Box::Box(double length, double width, double height) {
+   this.length = length;
+   this.width = width;
+   this.height = height;
 }
 
-void Box::setLength( double len ) {
-   length = len;
+/* --- Member function definition --- */
+// getters
+double Box::getLength() {
+   return length;
 }
-void Box::setBreadth( double bre ) {
-   breadth = bre;
+double Box::getWidth() {
+   return width:
 }
-void Box::setHeight( double hei ) {
-   height = hei;
+double Box::getHeight() {
+   return height;
 }
+// setters
+void Box::setLength(double length) {
+   this.length = length;
+}
+void Box::setWidth(double width) {
+   this.width = width;
+}
+void Box::setHeight(double heigth) {
+   this.height = height;
+}
+// you already got it :)
+double Box::getVolume(void) {
+   return length * width * height;
+}
+```
 
 ### main.cpp
+```C++
 // Main function for the program
 int main() {
-   Box Box1;                // Declare Box1 of type Box
+   Box Box1(6.0, 7.0, 5.0); // Declare Box1 of type Box
    Box Box2;                // Declare Box2 of type Box
    double volume = 0.0;     // Store the volume of a box here
- 
-   // box 1 specification
-   Box1.setLength(6.0); 
-   Box1.setBreadth(7.0); 
-   Box1.setHeight(5.0);
 
    // box 2 specification
    Box2.setLength(12.0); 
-   Box2.setBreadth(13.0); 
+   Box2.setWidth(13.0); 
    Box2.setHeight(10.0);
 
    // volume of box 1
    volume = Box1.getVolume();
-   cout << "Volume of Box1 : " << volume <<endl;
+   cout << "Volume of Box1 : " << volume << endl;
 
    // volume of box 2
    volume = Box2.getVolume();
-   cout << "Volume of Box2 : " << volume <<endl;
+   cout << "Volume of Box2 : " << volume << endl;
    return 0;
 }
+```
+
+### Output
+```
+Volume of Box1 : 210
+Volume of Box2 : 1560
 ```
