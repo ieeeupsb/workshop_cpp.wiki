@@ -17,3 +17,5 @@ Welcome to our C++, we've worked hard to create what we hope you'll find informa
 6. [Functions](section06_functions)
 7. [Data Structures](section07_introduction)
     * [Exercises](section07_exercises)
+8. [Classes](section08_introduction)
+    * [Exercises]()
