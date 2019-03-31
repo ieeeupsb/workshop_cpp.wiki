@@ -192,14 +192,44 @@ void foo() {
 }
 ```
 
-## The *const* keyword
+## The `const` keyword
 
-In C++ and almost every programming language, we have the concept of constant - a "variable" that cannot be modified.
+In C++ and almost every programming language, we have the concept of constant - **a "variable" that cannot be modified.**
 
 If you are starting programming this can seem useless, but in fact, is a useful resource of programming languages.
 
 Imagine you want to store the value of PI... You know that this value won't change while your program runs. So you can declare this value as a constant and prevent you from changing its value. 
+```C++
+const PI = acos(-1);
+```
+
+## The `static` keyword
+
+When a variable is declared as `static`, **space for it gets allocated for the lifetime of the program**. Even if the function is called multiple times, space for the static variable **is allocated only once and the value of variable in the previous call gets carried through the next function call**. This is useful for implementing coroutines in C/C++ or any other application where previous state of function needs to be stored.
 
 ```C++
-const PI = 4*atan(1);
+#include <iostream> 
+#include <string> 
+using namespace std; 
+  
+void demo() {
+   // static variable
+   static int count = 0;
+
+   // printing count
+   cout << count << " ";
+     
+   // value is updated and will be carried to next function calls
+   count++;
+} 
+  
+int main() {
+   for (int i=0; i<5; i++)
+      demo();
+   return 0;
+}
+```
+Output
+```
+0 1 2 3 4 
 ```
