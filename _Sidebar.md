@@ -11,6 +11,8 @@
 5. [Control Flow](section05_introduction)
 6. [Functions](section06_functions)
 7. [Data Structures](section07_introduction)
+8. [Classes](section08_introduction)
+9. [Memory Management](section09_introduction)
 
 # Exercises
 1. [Variables and Operators](section04_exercises)

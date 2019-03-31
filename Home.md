@@ -19,3 +19,4 @@ Welcome to our C++, we've worked hard to create what we hope you'll find informa
     * [Exercises](section07_exercises)
 8. [Classes](section08_introduction)
     * [Exercises]()
+9. [Memory Management](section09_introduction)
