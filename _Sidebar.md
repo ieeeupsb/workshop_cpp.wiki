@@ -1,7 +1,7 @@
 # Intro
  * [Home](https://github.com/ieeeupsb/workshop_cpp/wiki)
  * [Repository](https://github.com/ieeeupsb/workshop_cpp)
- * [Presentation]()
+ * [Presentation](https://ieeeupsb.github.io/workshop_cpp)
 
 # Topics
 1. [Why Learn C++](section01_why_learn_cpp)
